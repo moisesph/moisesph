@@ -2,12 +2,12 @@
 
 Hello, GitHub! 👋
 
-I'm Moises Pleytez, a student at Brigham Young University-Idaho interested in  computer science, data science, web development, machine learning. Welcome to my GitHub profile!
+I'm Moises Pleytez, I am a Bacheloor in Computer Science from Brigham Young University-Idaho. Welcome to my GitHub profile!
 
 ## About Me
 
-- I'm currently learning .NET
-- My goals are to learn implementations with AI
+- Full Stack Developer
+- Over 3 years of Experience
 
 ## Technologies and Tools
 
